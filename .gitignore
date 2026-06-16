@@ -1,0 +1,25 @@
+# Directories
+justSphereCode/data/
+purcell/data/
+scripts/data/
+fields/data/
+scripts/figures/
+scripts/pictures/
+fields/figures/
+poyntingComsol/
+
+# Files
+.DS_Store
+*.csv
+*.png
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+*.fsp
+*.h5
+*.mat
+*.asv
+*.pyc
+__MACOSX/

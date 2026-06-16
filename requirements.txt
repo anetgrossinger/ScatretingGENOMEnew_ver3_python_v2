@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+h5py
+smop
+networkx==2.8.8

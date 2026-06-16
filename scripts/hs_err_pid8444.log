@@ -1,0 +1,497 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x0000000076178624, pid=8444, tid=25780
+#
+# JRE version: 7.0_11-b21
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (23.6-b04 mixed mode windows-amd64 compressed oops)
+# Problematic frame:
+# C  0x0000000076178624
+#
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+# If you would like to submit a bug report, please visit:
+#   http://bugreport.sun.com/bugreport/crash.jsp
+# The crash happened outside the Java Virtual Machine in native code.
+# See problematic frame for where to report the bug.
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000000059d5a800):  JavaThread "AWT-EventQueue-0" [_thread_in_native, id=25780, stack(0x0000000097ff0000,0x000000009bff0000)]
+
+siginfo: ExceptionCode=0xc0000005, reading address 0x0000000000000008
+
+Registers:
+RAX=0x000000000000000d, RBX=0x0000000059d5a9d8, RCX=0x0000000000000000, RDX=0x000000004e010ec2
+RSP=0x000000009bfeddc8, RBP=0x0000000059d5a9d8, RSI=0x00000000758e4300, RDI=0x00000000741cbc60
+R8 =0x0000000000002c46, R9 =0x000000000000004e, R10=0x0000000013c00000, R11=0x0000000000000ec2
+R12=0x000000004e010ec2, R13=0x0000000000000000, R14=0x0000000000000013, R15=0x0000000059d5a800
+RIP=0x0000000076178624, EFLAGS=0x0000000000010206
+
+Top of Stack: (sp=0x000000009bfeddc8)
+0x000000009bfeddc8:   0000000076139589 0000000059d5a9d8
+0x000000009bfeddd8:   00000000758e4300 000000000049414e
+0x000000009bfedde8:   000000000049414e 0000000000000000
+0x000000009bfeddf8:   00000000758e4300 000000009bfee488
+0x000000009bfede08:   000000007611a6b1 0000000059d5a9d8
+0x000000009bfede18:   0000000000000000 000000009bfedf01
+0x000000009bfede28:   00000000000009b4 0000000177402ef0
+0x000000009bfede38:   000000007613627a 000000009bfee488
+0x000000009bfede48:   000000009bfedf40 0000000059d5a9d8
+0x000000009bfede58:   403f000000000000 0000000000000000
+0x000000009bfede68:   0000000000000009 0000000000000029
+0x000000009bfede78:   000000009bfedef0 0000000000000002
+0x000000009bfede88:   00000000329d3c08 0000000059d5a800
+0x000000009bfede98:   00000000322c0577 000000009bfee198
+0x000000009bfedea8:   000000007640e872 0000000100000000
+0x000000009bfedeb8:   000000009bfee490 0000000059d5a9d8 
+
+Instructions: (pc=0x0000000076178624)
+0x0000000076178604:   5e 41 5d 41 5c 5f c3 cc 48 8b 41 08 48 05 00 04
+0x0000000076178614:   00 00 c3 cc 48 8b 41 08 48 8b 80 18 0c 00 00 c3
+0x0000000076178624:   48 8b 49 08 48 85 c9 74 05 e9 0e 72 fe ff 33 c0
+0x0000000076178634:   c3 cc cc cc 48 83 ec 28 48 8b 49 08 48 85 c9 74 
+
+
+Register to memory mapping:
+
+RAX=0x000000000000000d is an unknown value
+RBX=0x0000000059d5a9d8 is an unknown value
+RCX=0x0000000000000000 is an unknown value
+RDX=0x000000004e010ec2 is pointing into the stack for thread: 0x0000000031c84000
+RSP=0x000000009bfeddc8 is pointing into the stack for thread: 0x0000000059d5a800
+RBP=0x0000000059d5a9d8 is an unknown value
+RSI=0x00000000758e4300 is an unknown value
+RDI=0x00000000741cbc60 is an unknown value
+R8 =0x0000000000002c46 is an unknown value
+R9 =0x000000000000004e is an unknown value
+R10=0x0000000013c00000 is an unknown value
+R11=0x0000000000000ec2 is an unknown value
+R12=0x000000004e010ec2 is pointing into the stack for thread: 0x0000000031c84000
+R13=0x0000000000000000 is an unknown value
+R14=0x0000000000000013 is an unknown value
+R15=0x0000000059d5a800 is a thread
+
+
+Stack: [0x0000000097ff0000,0x000000009bff0000],  sp=0x000000009bfeddc8,  free space=65527k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  0x0000000076178624
+
+Java frames: (J=compiled Java code, j=interpreted, Vv=VM code)
+J  sun.java2d.windows.GDIBlitLoops.nativeBlit(Lsun/java2d/SurfaceData;Lsun/java2d/SurfaceData;Lsun/java2d/pipe/Region;IIIIIIIIIZ)V
+J  sun.java2d.windows.GDIBlitLoops.Blit(Lsun/java2d/SurfaceData;Lsun/java2d/SurfaceData;Ljava/awt/Composite;Lsun/java2d/pipe/Region;IIIIII)V
+J  sun.java2d.pipe.DrawImage.copyImage(Lsun/java2d/SunGraphics2D;Ljava/awt/Image;IILjava/awt/Color;Ljava/awt/image/ImageObserver;)Z
+J  javax.swing.RepaintManager$PaintManager.paintDoubleBuffered(Ljavax/swing/JComponent;Ljava/awt/Image;Ljava/awt/Graphics;IIII)V
+J  javax.swing.RepaintManager$PaintManager.paint(Ljavax/swing/JComponent;Ljavax/swing/JComponent;Ljava/awt/Graphics;IIII)Z
+J  javax.swing.JComponent.paint(Ljava/awt/Graphics;)V
+j  java.awt.GraphicsCallback$PaintCallback.run(Ljava/awt/Component;Ljava/awt/Graphics;)V+2
+j  sun.awt.SunGraphicsCallback.runOneComponent(Ljava/awt/Component;Ljava/awt/Rectangle;Ljava/awt/Graphics;Ljava/awt/Shape;I)V+155
+j  sun.awt.SunGraphicsCallback.runComponents([Ljava/awt/Component;Ljava/awt/Graphics;I)V+194
+j  java.awt.Container.paint(Ljava/awt/Graphics;)V+58
+j  java.awt.Window.paint(Ljava/awt/Graphics;)V+68
+J  javax.swing.RepaintManager.paintDirtyRegions(Ljava/util/Map;)V
+J  javax.swing.RepaintManager$ProcessingRunnable.run()V
+J  java.awt.EventQueue.access$200(Ljava/awt/EventQueue;Ljava/awt/AWTEvent;Ljava/lang/Object;)V
+J  java.awt.EventQueue$3.run()Ljava/lang/Object;
+v  ~StubRoutines::call_stub
+J  java.security.AccessController.doPrivileged(Ljava/security/PrivilegedAction;Ljava/security/AccessControlContext;)Ljava/lang/Object;
+J  java.awt.EventDispatchThread.pumpOneEventForFilters(I)V
+J  java.awt.EventDispatchThread.pumpEventsForFilter(ILjava/awt/Conditional;Ljava/awt/EventFilter;)V
+j  java.awt.EventDispatchThread.pumpEventsForHierarchy(ILjava/awt/Conditional;Ljava/awt/Component;)V+11
+j  java.awt.EventDispatchThread.pumpEvents(ILjava/awt/Conditional;)V+4
+j  java.awt.EventDispatchThread.pumpEvents(Ljava/awt/Conditional;)V+3
+j  java.awt.EventDispatchThread.run()V+9
+v  ~StubRoutines::call_stub
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x00000000b9029000 JavaThread "Image Fetcher 0" daemon [_thread_blocked, id=21296, stack(0x00000001a00d0000,0x00000001a40d0000)]
+  0x00000000b9021800 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=18752, stack(0x000000014c030000,0x0000000150030000)]
+  0x00000000b9021000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=24072, stack(0x00000000afa50000,0x00000000b3a50000)]
+  0x0000000165f90000 JavaThread "Foxtrot Multi Worker Thread Runner #2" daemon [_thread_blocked, id=29348, stack(0x000000017aa70000,0x000000017ea70000)]
+  0x0000000166d88800 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=30444, stack(0x00000001800d0000,0x00000001840d0000)]
+  0x0000000166d8a000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=11916, stack(0x0000000172030000,0x0000000176030000)]
+  0x0000000166d8c000 JavaThread "Prefs Updater" daemon [_thread_blocked, id=17164, stack(0x0000000150030000,0x0000000154030000)]
+  0x000000005b14a000 JavaThread "Foxtrot Single Worker Thread #1" daemon [_thread_blocked, id=8432, stack(0x00000000d0fc0000,0x00000000d4fc0000)]
+  0x00000000758c7000 JavaThread "Swing-Shell" daemon [_thread_blocked, id=23500, stack(0x0000000154030000,0x0000000158030000)]
+  0x000000005b14f000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=25488, stack(0x0000000148030000,0x000000014c030000)]
+  0x000000005b14c000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=28960, stack(0x0000000144030000,0x0000000148030000)]
+  0x000000005b14b800 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=24392, stack(0x0000000140030000,0x0000000144030000)]
+  0x0000000059d58000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=10832, stack(0x000000013c000000,0x0000000140000000)]
+  0x0000000059d5e000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=30388, stack(0x0000000138000000,0x000000013c000000)]
+  0x0000000059d5c800 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=14208, stack(0x0000000134000000,0x0000000138000000)]
+  0x0000000059d5c000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=6768, stack(0x000000012c000000,0x0000000130000000)]
+  0x0000000059d5d800 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=21852, stack(0x0000000128000000,0x000000012c000000)]
+  0x000000005a7fc800 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=33400, stack(0x0000000124000000,0x0000000128000000)]
+  0x000000005a7fc000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=5812, stack(0x0000000120000000,0x0000000124000000)]
+  0x000000005a7f9800 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=30804, stack(0x000000011c000000,0x0000000120000000)]
+  0x000000005a7fb000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=13136, stack(0x0000000118000000,0x000000011c000000)]
+  0x000000005a7f8000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=10796, stack(0x0000000114000000,0x0000000118000000)]
+  0x000000005a7f9000 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=27964, stack(0x0000000110000000,0x0000000114000000)]
+  0x000000005a7f7800 JavaThread "Code Analyzer updating thread" [_thread_blocked, id=28896, stack(0x000000010c000000,0x0000000110000000)]
+  0x000000005a7fd800 JavaThread "Active Reference Queue Daemon" daemon [_thread_blocked, id=12988, stack(0x0000000108000000,0x000000010c000000)]
+  0x000000005a7f0000 JavaThread "Timer-1" daemon [_thread_blocked, id=27740, stack(0x0000000104000000,0x0000000108000000)]
+  0x000000005a7f0800 JavaThread "ClipboardMonitor Timer" daemon [_thread_blocked, id=19708, stack(0x0000000100000000,0x0000000104000000)]
+  0x000000005a7ee800 JavaThread "Explorer NavigationContext request queue" daemon [_thread_in_native, id=30588, stack(0x00000000d4fc0000,0x00000000d8fc0000)]
+  0x000000005a7f3000 JavaThread "AddressBar directory emptiness poller" daemon [_thread_in_native, id=10208, stack(0x00000000ccfc0000,0x00000000d0fc0000)]
+  0x000000005a7f3800 JavaThread "Explorer Refresh Service 467871058" daemon [_thread_blocked, id=13392, stack(0x00000000c8fc0000,0x00000000ccfc0000)]
+  0x000000005a7f2000 JavaThread "Thread-4" daemon [_thread_blocked, id=2520, stack(0x00000000c3ff0000,0x00000000c7ff0000)]
+  0x0000000059d59800 JavaThread "TimerQueue" daemon [_thread_blocked, id=11624, stack(0x00000000b3ff0000,0x00000000b7ff0000)]
+  0x0000000059d5b000 JavaThread "Thread-3" daemon [_thread_blocked, id=17492, stack(0x000000009bff0000,0x000000009fff0000)]
+=>0x0000000059d5a800 JavaThread "AWT-EventQueue-0" [_thread_in_native, id=25780, stack(0x0000000097ff0000,0x000000009bff0000)]
+  0x0000000059d59000 JavaThread "AWT-Shutdown" [_thread_blocked, id=31500, stack(0x0000000087ff0000,0x000000008bff0000)]
+  0x0000000059d0e000 JavaThread "FelixPackageAdmin" daemon [_thread_blocked, id=18164, stack(0x00000000a7ff0000,0x00000000abff0000)]
+  0x0000000059c73800 JavaThread "FelixStartLevel" daemon [_thread_blocked, id=19352, stack(0x00000000a3ff0000,0x00000000a7ff0000)]
+  0x0000000059c72800 JavaThread "FelixDispatchQueue" daemon [_thread_blocked, id=19832, stack(0x000000009fff0000,0x00000000a3ff0000)]
+  0x0000000059b6b800 JavaThread "com.google.common.base.internal.Finalizer" daemon [_thread_blocked, id=14588, stack(0x0000000093ff0000,0x0000000097ff0000)]
+  0x0000000059a62800 JavaThread "AWT-Windows" daemon [_thread_in_native, id=25752, stack(0x000000008bff0000,0x000000008fff0000)]
+  0x0000000059a61000 JavaThread "Java2D Disposer" daemon [_thread_blocked, id=31460, stack(0x0000000083ff0000,0x0000000087ff0000)]
+  0x000000005977e800 JavaThread "Timer-0" [_thread_blocked, id=3968, stack(0x000000007fff0000,0x0000000083ff0000)]
+  0x0000000059783000 JavaThread "EventMgr Dispatcher" daemon [_thread_in_native, id=17404, stack(0x000000007b510000,0x000000007f510000)]
+  0x0000000031d2b000 JavaThread "Service Thread" daemon [_thread_blocked, id=8504, stack(0x000000006ff60000,0x0000000073f60000)]
+  0x0000000031d1c000 JavaThread "C2 CompilerThread1" daemon [_thread_blocked, id=1824, stack(0x0000000061370000,0x0000000065370000)]
+  0x0000000031d1a800 JavaThread "C2 CompilerThread0" daemon [_thread_blocked, id=26856, stack(0x000000005d370000,0x0000000061370000)]
+  0x0000000031cc6800 JavaThread "Attach Listener" daemon [_thread_blocked, id=28360, stack(0x0000000055560000,0x0000000059560000)]
+  0x0000000031c94800 JavaThread "Finalizer" daemon [_thread_blocked, id=26860, stack(0x0000000051560000,0x0000000055560000)]
+  0x0000000031c84000 JavaThread "Reference Handler" daemon [_thread_blocked, id=28792, stack(0x000000004b970000,0x000000004f970000)]
+  0x000000002ff03800 JavaThread "main" [_thread_in_native, id=9196, stack(0x0000000000400000,0x0000000004400000)]
+
+Other Threads:
+  0x0000000031c81000 VMThread [stack: 0x0000000047970000,0x000000004b970000] [id=27872]
+  0x0000000031d6c000 WatcherThread [stack: 0x0000000077510000,0x000000007b510000] [id=28624]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap
+ PSYoungGen      total 73856K, used 36821K [0x00000000fa000000, 0x0000000100000000, 0x0000000100000000)
+  eden space 53888K, 38% used [0x00000000fa000000,0x00000000fb47a1a0,0x00000000fd4a0000)
+  from space 19968K, 79% used [0x00000000febf0000,0x00000000ffb6b4f8,0x00000000fff70000)
+  to   space 22208K, 0% used [0x00000000fd4a0000,0x00000000fd4a0000,0x00000000fea50000)
+ ParOldGen       total 294912K, used 181236K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 61% used [0x00000000e8000000,0x00000000f30fd040,0x00000000fa000000)
+ PSPermGen       total 64064K, used 63709K [0x00000000e0000000, 0x00000000e3e90000, 0x00000000e8000000)
+  object space 64064K, 99% used [0x00000000e0000000,0x00000000e3e37478,0x00000000e3e90000)
+
+Card table byte_map: [0x0000000035380000,0x0000000035490000] byte_map_base: 0x0000000034c80000
+
+Polling page: 0x0000000032290000
+
+Code Cache  [0x00000000322c0000, 0x0000000032f10000, 0x00000000352c0000)
+ total_blobs=4405 nmethods=3728 adapters=623 free_code_cache=36725Kb largest_free_block=37435904
+
+Compilation events (10 events):
+Event: 215080.901 Thread 0x0000000031d1c000 4096             javax.swing.plaf.basic.BasicButtonListener::propertyChange (80 bytes)
+Event: 215080.907 Thread 0x0000000031d1c000 nmethod 4096 0x0000000032f04410 code [0x0000000032f04620, 0x0000000032f04a90]
+Event: 215085.123 Thread 0x0000000031d1a800 4097             javax.swing.text.AbstractDocument::fireUndoableEditUpdate (47 bytes)
+Event: 215085.125 Thread 0x0000000031d1a800 nmethod 4097 0x0000000032e1e790 code [0x0000000032e1e900, 0x0000000032e1eaa8]
+Event: 215085.127 Thread 0x0000000031d1c000 4098   !         javax.swing.text.html.StyleSheet::getRule (388 bytes)
+Event: 215085.158 Thread 0x0000000031d1c000 nmethod 4098 0x0000000032f07e50 code [0x0000000032f082a0, 0x0000000032f0a228]
+Event: 257475.455 Thread 0x0000000031d1a800 4099             java.util.concurrent.CopyOnWriteArrayList$COWIterator::<init> (7 bytes)
+Event: 257475.456 Thread 0x0000000031d1a800 nmethod 4099 0x0000000032e22f90 code [0x0000000032e230c0, 0x0000000032e23138]
+Event: 257475.457 Thread 0x0000000031d1c000 4100             java.util.concurrent.CopyOnWriteArrayList$COWIterator::<init> (15 bytes)
+Event: 257475.458 Thread 0x0000000031d1c000 nmethod 4100 0x0000000032811bd0 code [0x0000000032811d00, 0x0000000032811d78]
+
+GC Heap History (10 events):
+Event: 257474.396 GC heap before
+{Heap before GC invocations=2709 (full 61):
+ PSYoungGen      total 73664K, used 60248K [0x00000000fa000000, 0x00000000ffdf0000, 0x0000000100000000)
+  eden space 51840K, 100% used [0x00000000fa000000,0x00000000fd2a0000,0x00000000fd2a0000)
+  from space 21824K, 38% used [0x00000000fd2a0000,0x00000000fdad60a8,0x00000000fe7f0000)
+  to   space 20672K, 0% used [0x00000000fe9c0000,0x00000000fe9c0000,0x00000000ffdf0000)
+ ParOldGen       total 294912K, used 265982K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 90% used [0x00000000e8000000,0x00000000f83bf930,0x00000000fa000000)
+ PSPermGen       total 64192K, used 63835K [0x00000000e0000000, 0x00000000e3eb0000, 0x00000000e8000000)
+  object space 64192K, 99% used [0x00000000e0000000,0x00000000e3e56dc0,0x00000000e3eb0000)
+Event: 257474.418 GC heap after
+Heap after GC invocations=2709 (full 61):
+ PSYoungGen      total 75840K, used 10415K [0x00000000fa000000, 0x00000000ffe40000, 0x0000000100000000)
+  eden space 55168K, 0% used [0x00000000fa000000,0x00000000fa000000,0x00000000fd5e0000)
+  from space 20672K, 50% used [0x00000000fe9c0000,0x00000000ff3ebc40,0x00000000ffdf0000)
+  to   space 20352K, 0% used [0x00000000fd5e0000,0x00000000fd5e0000,0x00000000fe9c0000)
+ ParOldGen       total 294912K, used 265998K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 90% used [0x00000000e8000000,0x00000000f83c3930,0x00000000fa000000)
+ PSPermGen       total 64192K, used 63835K [0x00000000e0000000, 0x00000000e3eb0000, 0x00000000e8000000)
+  object space 64192K, 99% used [0x00000000e0000000,0x00000000e3e56dc0,0x00000000e3eb0000)
+}
+Event: 257474.513 GC heap before
+{Heap before GC invocations=2710 (full 61):
+ PSYoungGen      total 75840K, used 65583K [0x00000000fa000000, 0x00000000ffe40000, 0x0000000100000000)
+  eden space 55168K, 100% used [0x00000000fa000000,0x00000000fd5e0000,0x00000000fd5e0000)
+  from space 20672K, 50% used [0x00000000fe9c0000,0x00000000ff3ebc40,0x00000000ffdf0000)
+  to   space 20352K, 0% used [0x00000000fd5e0000,0x00000000fd5e0000,0x00000000fe9c0000)
+ ParOldGen       total 294912K, used 265998K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 90% used [0x00000000e8000000,0x00000000f83c3930,0x00000000fa000000)
+ PSPermGen       total 64192K, used 63835K [0x00000000e0000000, 0x00000000e3eb0000, 0x00000000e8000000)
+  object space 64192K, 99% used [0x00000000e0000000,0x00000000e3e56dc0,0x00000000e3eb0000)
+Event: 257474.530 GC heap after
+Heap after GC invocations=2710 (full 61):
+ PSYoungGen      total 75520K, used 275K [0x00000000fa000000, 0x00000000fffd0000, 0x0000000100000000)
+  eden space 55168K, 0% used [0x00000000fa000000,0x00000000fa000000,0x00000000fd5e0000)
+  from space 20352K, 1% used [0x00000000fd5e0000,0x00000000fd624ce0,0x00000000fe9c0000)
+  to   space 20416K, 0% used [0x00000000febe0000,0x00000000febe0000,0x00000000fffd0000)
+ ParOldGen       total 294912K, used 275089K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 93% used [0x00000000e8000000,0x00000000f8ca4420,0x00000000fa000000)
+ PSPermGen       total 64192K, used 63835K [0x00000000e0000000, 0x00000000e3eb0000, 0x00000000e8000000)
+  object space 64192K, 99% used [0x00000000e0000000,0x00000000e3e56dc0,0x00000000e3eb0000)
+}
+Event: 257474.530 GC heap before
+{Heap before GC invocations=2711 (full 62):
+ PSYoungGen      total 75520K, used 275K [0x00000000fa000000, 0x00000000fffd0000, 0x0000000100000000)
+  eden space 55168K, 0% used [0x00000000fa000000,0x00000000fa000000,0x00000000fd5e0000)
+  from space 20352K, 1% used [0x00000000fd5e0000,0x00000000fd624ce0,0x00000000fe9c0000)
+  to   space 20416K, 0% used [0x00000000febe0000,0x00000000febe0000,0x00000000fffd0000)
+ ParOldGen       total 294912K, used 275089K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 93% used [0x00000000e8000000,0x00000000f8ca4420,0x00000000fa000000)
+ PSPermGen       total 64192K, used 63835K [0x00000000e0000000, 0x00000000e3eb0000, 0x00000000e8000000)
+  object space 64192K, 99% used [0x00000000e0000000,0x00000000e3e56dc0,0x00000000e3eb0000)
+Event: 257475.454 GC heap after
+Heap after GC invocations=2711 (full 62):
+ PSYoungGen      total 75520K, used 0K [0x00000000fa000000, 0x00000000fffd0000, 0x0000000100000000)
+  eden space 55168K, 0% used [0x00000000fa000000,0x00000000fa000000,0x00000000fd5e0000)
+  from space 20352K, 0% used [0x00000000fd5e0000,0x00000000fd5e0000,0x00000000fe9c0000)
+  to   space 20416K, 0% used [0x00000000febe0000,0x00000000febe0000,0x00000000fffd0000)
+ ParOldGen       total 294912K, used 175204K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 59% used [0x00000000e8000000,0x00000000f2b19330,0x00000000fa000000)
+ PSPermGen       total 64064K, used 63708K [0x00000000e0000000, 0x00000000e3e90000, 0x00000000e8000000)
+  object space 64064K, 99% used [0x00000000e0000000,0x00000000e3e37158,0x00000000e3e90000)
+}
+Event: 257476.016 GC heap before
+{Heap before GC invocations=2712 (full 62):
+ PSYoungGen      total 75520K, used 55168K [0x00000000fa000000, 0x00000000fffd0000, 0x0000000100000000)
+  eden space 55168K, 100% used [0x00000000fa000000,0x00000000fd5e0000,0x00000000fd5e0000)
+  from space 20352K, 0% used [0x00000000fd5e0000,0x00000000fd5e0000,0x00000000fe9c0000)
+  to   space 20416K, 0% used [0x00000000febe0000,0x00000000febe0000,0x00000000fffd0000)
+ ParOldGen       total 294912K, used 175204K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 59% used [0x00000000e8000000,0x00000000f2b19330,0x00000000fa000000)
+ PSPermGen       total 64064K, used 63709K [0x00000000e0000000, 0x00000000e3e90000, 0x00000000e8000000)
+  object space 64064K, 99% used [0x00000000e0000000,0x00000000e3e37478,0x00000000e3e90000)
+Event: 257476.093 GC heap after
+Heap after GC invocations=2712 (full 62):
+ PSYoungGen      total 77760K, used 896K [0x00000000fa000000, 0x00000000fffb0000, 0x0000000100000000)
+  eden space 57472K, 0% used [0x00000000fa000000,0x00000000fa000000,0x00000000fd820000)
+  from space 20288K, 4% used [0x00000000febe0000,0x00000000fecc0000,0x00000000fffb0000)
+  to   space 20224K, 0% used [0x00000000fd820000,0x00000000fd820000,0x00000000febe0000)
+ ParOldGen       total 294912K, used 175204K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 59% used [0x00000000e8000000,0x00000000f2b19330,0x00000000fa000000)
+ PSPermGen       total 64064K, used 63709K [0x00000000e0000000, 0x00000000e3e90000, 0x00000000e8000000)
+  object space 64064K, 99% used [0x00000000e0000000,0x00000000e3e37478,0x00000000e3e90000)
+}
+Event: 257485.752 GC heap before
+{Heap before GC invocations=2713 (full 62):
+ PSYoungGen      total 77760K, used 58368K [0x00000000fa000000, 0x00000000fffb0000, 0x0000000100000000)
+  eden space 57472K, 100% used [0x00000000fa000000,0x00000000fd820000,0x00000000fd820000)
+  from space 20288K, 4% used [0x00000000febe0000,0x00000000fecc0000,0x00000000fffb0000)
+  to   space 20224K, 0% used [0x00000000fd820000,0x00000000fd820000,0x00000000febe0000)
+ ParOldGen       total 294912K, used 175204K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 59% used [0x00000000e8000000,0x00000000f2b19330,0x00000000fa000000)
+ PSPermGen       total 64064K, used 63709K [0x00000000e0000000, 0x00000000e3e90000, 0x00000000e8000000)
+  object space 64064K, 99% used [0x00000000e0000000,0x00000000e3e37478,0x00000000e3e90000)
+Event: 257486.362 GC heap after
+Heap after GC invocations=2713 (full 62):
+ PSYoungGen      total 77696K, used 192K [0x00000000fa000000, 0x00000000fff70000, 0x0000000100000000)
+  eden space 57472K, 0% used [0x00000000fa000000,0x00000000fa000000,0x00000000fd820000)
+  from space 20224K, 0% used [0x00000000fd820000,0x00000000fd850000,0x00000000febe0000)
+  to   space 19968K, 0% used [0x00000000febf0000,0x00000000febf0000,0x00000000fff70000)
+ ParOldGen       total 294912K, used 175972K [0x00000000e8000000, 0x00000000fa000000, 0x00000000fa000000)
+  object space 294912K, 59% used [0x00000000e8000000,0x00000000f2bd9330,0x00000000fa000000)
+ PSPermGen       total 64064K, used 63709K [0x00000000e0000000, 0x00000000e3e90000, 0x00000000e8000000)
+  object space 64064K, 99% used [0x00000000e0000000,0x00000000e3e37478,0x00000000e3e90000)
+}
+
+Deoptimization events (10 events):
+Event: 211618.149 Thread 0x0000000059d5a800 Uncommon trap -42 fr.pc 0x0000000032d1e33c
+Event: 211618.149 Thread 0x0000000059d5a800 Uncommon trap -42 fr.pc 0x0000000032d1e33c
+Event: 212101.317 Thread 0x0000000059d5a800 Uncommon trap -58 fr.pc 0x0000000032ac873c
+Event: 212101.319 Thread 0x0000000059d5a800 Uncommon trap -58 fr.pc 0x0000000032ac873c
+Event: 212101.319 Thread 0x0000000059d5a800 Uncommon trap -83 fr.pc 0x0000000032d4a634
+Event: 212228.841 Thread 0x0000000059d5a800 Uncommon trap -34 fr.pc 0x0000000032b8fa80
+Event: 214001.449 Thread 0x0000000059d5a800 Uncommon trap -83 fr.pc 0x0000000032e3e018
+Event: 214001.452 Thread 0x0000000059d5a800 Uncommon trap -83 fr.pc 0x0000000032e1afc0
+Event: 214245.872 Thread 0x0000000059d5a800 Uncommon trap -34 fr.pc 0x0000000032dd24ac
+Event: 214685.977 Thread 0x0000000059d5a800 Uncommon trap -83 fr.pc 0x00000000327aa434
+
+Internal exceptions (10 events):
+Event: 214509.209 Thread 0x0000000031c94800 Threw 0x00000000fa2fa648 at C:\jdk7u1_64p\jdk7u11\hotspot\src\share\vm\interpreter\interpreterRuntime.cpp:362
+Event: 214509.209 Thread 0x0000000031c94800 Threw 0x00000000fa2fa820 at C:\jdk7u1_64p\jdk7u11\hotspot\src\share\vm\interpreter\interpreterRuntime.cpp:362
+Event: 214509.209 Thread 0x0000000031c94800 Threw 0x00000000fa2fa9f8 at C:\jdk7u1_64p\jdk7u11\hotspot\src\share\vm\interpreter\interpreterRuntime.cpp:362
+Event: 214509.209 Thread 0x0000000031c94800 Threw 0x00000000fa2fab30 at C:\jdk7u1_64p\jdk7u11\hotspot\src\share\vm\interpreter\interpreterRuntime.cpp:362
+Event: 214509.209 Thread 0x0000000031c94800 Threw 0x00000000fa334948 at C:\jdk7u1_64p\jdk7u11\hotspot\src\share\vm\interpreter\interpreterRuntime.cpp:362
+Event: 214509.209 Thread 0x0000000031c94800 Threw 0x00000000fa334b20 at C:\jdk7u1_64p\jdk7u11\hotspot\src\share\vm\interpreter\interpreterRuntime.cpp:362
+Event: 214509.209 Thread 0x0000000031c94800 Threw 0x00000000fa334cf8 at C:\jdk7u1_64p\jdk7u11\hotspot\src\share\vm\interpreter\interpreterRuntime.cpp:362
+Event: 214509.209 Thread 0x0000000031c94800 Threw 0x00000000fa334ed0 at C:\jdk7u1_64p\jdk7u11\hotspot\src\share\vm\interpreter\interpreterRuntime.cpp:362
+Event: 214509.209 Thread 0x0000000031c94800 Threw 0x00000000fa335008 at C:\jdk7u1_64p\jdk7u11\hotspot\src\share\vm\interpreter\interpreterRuntime.cpp:362
+Event: 214509.209 Thread 0x0000000031c94800 Threw 0x00000000fa335290 at C:\jdk7u1_64p\jdk7u11\hotspot\src\share\vm\interpreter\interpreterRuntime.cpp:362
+
+Events (10 events):
+Event: 257474.395 Executing VM operation: ParallelGCFailedAllocation
+Event: 257474.418 Executing VM operation: ParallelGCFailedAllocation done
+Event: 257474.513 Executing VM operation: ParallelGCFailedAllocation
+Event: 257475.454 Executing VM operation: ParallelGCFailedAllocation done
+Event: 257475.455 loading class 0x00000000599e94c0 done
+Event: 257476.016 Executing VM operation: ParallelGCFailedAllocation
+Event: 257476.093 Executing VM operation: ParallelGCFailedAllocation done
+Event: 257476.440 Thread 0x00000000b9029000 Thread added: 0x00000000b9029000
+Event: 257476.953 Executing VM operation: ParallelGCFailedAllocation
+Event: 257486.363 Executing VM operation: ParallelGCFailedAllocation done
+
+
+Dynamic libraries:
+0x0000000140000000 - 0x0000000140029000 	C:\Program Files\MATLAB\R2013b\bin\win64\MATLAB.exe
+0x00007fffd3b20000 - 0x00007fffd3d10000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007fffd1da0000 - 0x00007fffd1e52000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007fffd0fe0000 - 0x00007fffd1285000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007fffce5c0000 - 0x00007fffce64f000 	C:\WINDOWS\SYSTEM32\apphelp.dll
+0x000000006f060000 - 0x000000006f3dc000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwservices.dll
+0x00007fffd2d90000 - 0x00007fffd2e33000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007fffd2ec0000 - 0x00007fffd2f5e000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007fffd3320000 - 0x00007fffd33b7000 	C:\WINDOWS\System32\sechost.dll
+0x00007fffd3470000 - 0x00007fffd358f000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007fffd35f0000 - 0x00007fffd36c0000 	C:\WINDOWS\System32\COMDLG32.dll
+0x00007fffd2f60000 - 0x00007fffd3297000 	C:\WINDOWS\System32\combase.dll
+0x00007fffd0aa0000 - 0x00007fffd0b9a000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007fffd1a90000 - 0x00007fffd1b11000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007fffd33c0000 - 0x00007fffd3467000 	C:\WINDOWS\System32\shcore.dll
+0x00007fffd1e60000 - 0x00007fffd1ff4000 	C:\WINDOWS\System32\USER32.dll
+0x00007fffd1290000 - 0x00007fffd12b1000 	C:\WINDOWS\System32\win32u.dll
+0x00007fffd35c0000 - 0x00007fffd35e6000 	C:\WINDOWS\System32\GDI32.dll
+0x00007fffd0c50000 - 0x00007fffd0de8000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007fffd0f40000 - 0x00007fffd0fde000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00000000514c0000 - 0x0000000051558000 	C:\Program Files\MATLAB\R2013b\bin\win64\MSVCP100.dll
+0x00007fffd36c0000 - 0x00007fffd3712000 	C:\WINDOWS\System32\SHLWAPI.dll
+0x00007fffd2080000 - 0x00007fffd2768000 	C:\WINDOWS\System32\SHELL32.dll
+0x00000000505d0000 - 0x00000000506a2000 	C:\Program Files\MATLAB\R2013b\bin\win64\MSVCR100.dll
+0x00007fffd0c00000 - 0x00007fffd0c4a000 	C:\WINDOWS\System32\cfgmgr32.dll
+0x00007fffd12f0000 - 0x00007fffd1a6b000 	C:\WINDOWS\System32\windows.storage.dll
+0x00007fffd0a20000 - 0x00007fffd0a43000 	C:\WINDOWS\System32\profapi.dll
+0x00007fffd0a50000 - 0x00007fffd0a9a000 	C:\WINDOWS\System32\powrprof.dll
+0x00007fffd09d0000 - 0x00007fffd09e0000 	C:\WINDOWS\System32\UMPDC.dll
+0x00007fffd0a00000 - 0x00007fffd0a11000 	C:\WINDOWS\System32\kernel.appcore.dll
+0x00007fffd1a70000 - 0x00007fffd1a87000 	C:\WINDOWS\System32\cryptsp.dll
+0x00007fffd32b0000 - 0x00007fffd331f000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007fffd3980000 - 0x00007fffd3ad7000 	C:\WINDOWS\System32\ole32.dll
+0x00007fffd38b0000 - 0x00007fffd3975000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x000000006e4d0000 - 0x000000006e57d000 	C:\Program Files\MATLAB\R2013b\bin\win64\mcr.dll
+0x000000006ad70000 - 0x000000006aedf000 	C:\Program Files\MATLAB\R2013b\bin\win64\mvm.dll
+0x000000006fe80000 - 0x000000006ff56000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwi18n.dll
+0x000000006f960000 - 0x000000006fb07000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwfl.dll
+0x00007fffd3780000 - 0x00007fffd379d000 	C:\WINDOWS\System32\imagehlp.dll
+0x000000006ef00000 - 0x000000006ef4e000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwregexp.dll
+0x00007fffd1bd0000 - 0x00007fffd1bd8000 	C:\WINDOWS\System32\PSAPI.DLL
+0x000000006eeb0000 - 0x000000006eef7000 	C:\Program Files\MATLAB\R2013b\bin\win64\mpath.dll
+0x000000006e580000 - 0x000000006e586000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwnativedisplay.dll
+0x000000006e5f0000 - 0x000000006e613000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwMATLAB_settings_res.dll
+0x00000000685f0000 - 0x000000006863d000 	C:\Program Files\MATLAB\R2013b\bin\win64\opccore.dll
+0x00000000684f0000 - 0x00000000685c6000 	C:\Program Files\MATLAB\R2013b\bin\win64\opcmodel.dll
+0x00000000684c0000 - 0x00000000684ed000 	C:\Program Files\MATLAB\R2013b\bin\win64\opczippackage.dll
+0x0000000068340000 - 0x00000000683a6000 	C:\Program Files\MATLAB\R2013b\bin\win64\opcmwservices.dll
+0x00000000514b0000 - 0x00000000514be000 	C:\Program Files\MATLAB\R2013b\bin\win64\boost_date_time-vc100-mt-1_49.dll
+0x00000000514a0000 - 0x00000000514b0000 	C:\Program Files\MATLAB\R2013b\bin\win64\boost_iostreams-vc100-mt-1_49.dll
+0x0000000051470000 - 0x000000005149c000 	C:\Program Files\MATLAB\R2013b\bin\win64\boost_filesystem-vc100-mt-1_49.dll
+0x0000000051460000 - 0x0000000051469000 	C:\Program Files\MATLAB\R2013b\bin\win64\boost_system-vc100-mt-1_49.dll
+0x0000000050580000 - 0x00000000505c6000 	C:\Program Files\MATLAB\R2013b\bin\win64\boost_serialization-vc100-mt-1_49.dll
+0x00007fffc5750000 - 0x00007fffc57f9000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.18362.1316_none_73b62828d8134176\COMCTL32.dll
+0x00007fffbc830000 - 0x00007fffbc863000 	C:\Program Files\MATLAB\R2013b\bin\win64\tbb.dll
+0x00007fffba830000 - 0x00007fffba847000 	C:\WINDOWS\SYSTEM32\NETAPI32.dll
+0x0000000051440000 - 0x0000000051451000 	C:\Program Files\MATLAB\R2013b\bin\win64\boost_thread-vc100-mt-1_49.dll
+0x0000000050300000 - 0x000000005038c000 	C:\Program Files\MATLAB\R2013b\bin\win64\boost_log-vc100-mt-1_49.dll
+0x000000006c710000 - 0x000000006c73f000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwbridge.dll
+0x000000006d760000 - 0x000000006d784000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmex.dll
+0x000000006e110000 - 0x000000006e4d0000 	C:\Program Files\MATLAB\R2013b\bin\win64\iqm.dll
+0x00000000772c0000 - 0x0000000077501000 	C:\Program Files\MATLAB\R2013b\bin\win64\xerces-c_2_7.dll
+0x0000000180000000 - 0x00000001800c2000 	C:\Program Files\MATLAB\R2013b\bin\win64\m_dispatcher.dll
+0x000000006c500000 - 0x000000006c651000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwgui.dll
+0x000000006bac0000 - 0x000000006c426000 	C:\Program Files\MATLAB\R2013b\bin\win64\hg.dll
+0x000000006b3a0000 - 0x000000006b4b2000 	C:\Program Files\MATLAB\R2013b\bin\win64\hgutils.dll
+0x000000006b780000 - 0x000000006b848000 	C:\Program Files\MATLAB\R2013b\bin\win64\jmi.dll
+0x000000006b2f0000 - 0x000000006b39e000 	C:\Program Files\MATLAB\R2013b\bin\win64\udd_mi.dll
+0x000000006af50000 - 0x000000006af6d000 	C:\Program Files\MATLAB\R2013b\bin\win64\mwoles05.DLL
+0x000000006afc0000 - 0x000000006b28f000 	C:\Program Files\MATLAB\R2013b\bin\win64\uiw.dll
+0x000000006aee0000 - 0x000000006af4c000 	C:\Program Files\MATLAB\R2013b\bin\win64\comcli.dll
+0x000000006fe70000 - 0x000000006fe7d000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwresource_core.dll
+0x0000000050550000 - 0x0000000050575000 	C:\Program Files\MATLAB\R2013b\bin\win64\LIBEXPAT.dll
+0x0000000050540000 - 0x0000000050550000 	C:\Program Files\MATLAB\R2013b\bin\win64\icuio49.dll
+0x00000000501c0000 - 0x00000000502fe000 	C:\Program Files\MATLAB\R2013b\bin\win64\icuuc49.dll
+0x0000000077080000 - 0x000000007720a000 	C:\Program Files\MATLAB\R2013b\bin\win64\icuin49.dll
+0x0000000050530000 - 0x000000005053e000 	C:\Program Files\MATLAB\R2013b\bin\win64\libminizip.dll
+0x0000000076fa0000 - 0x000000007707f000 	C:\Program Files\MATLAB\R2013b\bin\win64\boost_regex-vc100-mt-1_49.dll
+0x00000000501a0000 - 0x00000000501b1000 	C:\Program Files\MATLAB\R2013b\bin\win64\boost_signals-vc100-mt-1_49.dll
+0x000000006c4d0000 - 0x000000006c4f8000 	C:\Program Files\MATLAB\R2013b\bin\win64\graphics_util.dll
+0x000000006e870000 - 0x000000006e8e7000 	C:\Program Files\MATLAB\R2013b\bin\win64\xmlcore.dll
+0x000000006ba60000 - 0x000000006babd000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmat.dll
+0x000000006b730000 - 0x000000006b772000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwhardcopy.dll
+0x000000006b6d0000 - 0x000000006b72e000 	C:\Program Files\MATLAB\R2013b\bin\win64\libuij.dll
+0x0000000076a40000 - 0x0000000076f9d000 	C:\Program Files\MATLAB\R2013b\bin\win64\mfc100.dll
+0x00007fffb7820000 - 0x00007fffb78a9000 	C:\WINDOWS\SYSTEM32\WINSPOOL.DRV
+0x00007fffd12c0000 - 0x00007fffd12e6000 	C:\WINDOWS\System32\bcrypt.dll
+0x000000006b290000 - 0x000000006b2a3000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwgbt.dll
+0x000000006ced0000 - 0x000000006cf4f000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwlapack.dll
+0x0000000050170000 - 0x000000005019b000 	C:\Program Files\MATLAB\R2013b\bin\win64\ATL100.DLL
+0x000000006b2b0000 - 0x000000006b2e6000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwgbtutils.dll
+0x00007fffbbc40000 - 0x00007fffbbc5b000 	C:\WINDOWS\SYSTEM32\MPR.dll
+0x000000006afb0000 - 0x000000006afb9000 	C:\Program Files\MATLAB\R2013b\bin\win64\uinone.dll
+0x000000006af80000 - 0x000000006afac000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwnativedialogs.dll
+0x00007fffbbd60000 - 0x00007fffbbd67000 	C:\WINDOWS\SYSTEM32\MSIMG32.dll
+0x00007fffcf380000 - 0x00007fffcf470000 	C:\WINDOWS\SYSTEM32\PROPSYS.dll
+0x00007fffcff20000 - 0x00007fffcff5a000 	C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL
+0x0000000076980000 - 0x0000000076a38000 	C:\Program Files\MATLAB\R2013b\bin\win64\libtex_base.dll
+0x0000000050150000 - 0x0000000050167000 	C:\Program Files\MATLAB\R2013b\bin\win64\zlib1.dll
+0x000000006b850000 - 0x000000006ba58000 	C:\Program Files\MATLAB\R2013b\bin\win64\hdf5dll.dll
+0x000000006cf60000 - 0x000000006cf75000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwbinder.dll
+0x000000006cf50000 - 0x000000006cf5b000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwompwrapper.dll
+0x000000006af70000 - 0x000000006af7c000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwplatform_res.dll
+0x0000000004400000 - 0x00000000044bb000 	C:\Program Files\MATLAB\R2013b\bin\win64\libut.dll
+0x00000000105d0000 - 0x00000000106cb000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmx.dll
+0x00000000106d0000 - 0x0000000010cf8000 	C:\Program Files\MATLAB\R2013b\bin\win64\mlutil.dll
+0x0000000010d00000 - 0x000000001110f000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwMATLAB_res.dll
+0x0000000011110000 - 0x0000000011372000 	C:\Program Files\MATLAB\R2013b\bin\win64\mcos.dll
+0x0000000011380000 - 0x0000000011b7b000 	C:\Program Files\MATLAB\R2013b\bin\win64\m_interpreter.dll
+0x00000000001d0000 - 0x00000000001dc000 	C:\Program Files\MATLAB\R2013b\bin\win64\mlautoregister.dll
+0x0000000011b80000 - 0x0000000011c36000 	C:\Program Files\MATLAB\R2013b\bin\win64\udd.dll
+0x0000000011d00000 - 0x0000000011f05000 	C:\Program Files\MATLAB\R2013b\bin\win64\hgdatatypes.dll
+0x00000000001e0000 - 0x00000000001ee000 	C:\Program Files\MATLAB\R2013b\bin\win64\nativejava_services.dll
+0x0000000011f10000 - 0x0000000013032000 	C:\Program Files\MATLAB\R2013b\bin\win64\icudt49.dll
+0x00007fffc75c0000 - 0x00007fffc75e8000 	C:\Program Files\MATLAB\R2013b\bin\win64\tbbmalloc.dll
+0x000000006d6e0000 - 0x000000006d75b000 	C:\Program Files\MATLAB\R2013b\bin\win64\profiler.dll
+0x000000006d420000 - 0x000000006d447000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwmathrng.dll
+0x000000006d450000 - 0x000000006d5c8000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwmathutil.dll
+0x000000006ceb0000 - 0x000000006ced0000 	C:\Program Files\MATLAB\R2013b\bin\win64\m_pcodeio.dll
+0x000000006ce50000 - 0x000000006ceac000 	C:\Program Files\MATLAB\R2013b\bin\win64\m_ir.dll
+0x000000006c740000 - 0x000000006c768000 	C:\Program Files\MATLAB\R2013b\bin\win64\m_pcodegen.dll
+0x00007fffcf150000 - 0x00007fffcf344000 	C:\WINDOWS\SYSTEM32\dbghelp.dll
+0x000000006d2b0000 - 0x000000006d313000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwspmatrix.dll
+0x000000006d410000 - 0x000000006d420000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwmfl_rng.dll
+0x0000000013040000 - 0x00000000136f5000 	C:\Program Files\MATLAB\R2013b\bin\win64\m_parser.dll
+0x0000000013700000 - 0x0000000013818000 	C:\Program Files\MATLAB\R2013b\bin\win64\libmwmathcore.dll
+0x000000006c780000 - 0x000000006c797000 	C:\Program Files\MATLAB\R2013b\bin\win64\ir_xfmr.dll
+0x000000006c770000 - 0x000000006c780000 	C:\Program Files\MATLAB\R2013b\bin\win64\mtok.dll
+
+VM Arguments:
+jvm_args: -XX:PermSize=32m -Xms64m -XX:NewRatio=3 -XX:MaxPermSize=128m -Xmx384m -XX:MaxDirectMemorySize=2147400000 -Dsun.java2d.noddraw=true -Dsun.awt.nopixfmt=true -Xshare:off -Xrs -XX:-UseSplitVerifier -Djava.library.path=C:\Program Files\MATLAB\R2013b\bin\win64;C:\Program Files\MATLAB\R2013b\sys\jxbrowser\win64\lib vfprintf abort -Duser.language=he -Duser.country=IL 
+java_command: <unknown>
+Launcher Type: generic
+
+Environment Variables:
+PATH=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.5\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.5\libnvvp;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files (x86)\Microsoft ASP.NET\ASP.NET Web Pages\v1.0\;C:\Program Files\Microsoft SQL Server\110\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\Program Files\Common Files\Autodesk Shared\;C:\Program Files (x86)\Skype\Phone\;C:\Program Files (x86)\GtkSharp\2.12\bin;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\MATLAB\R2013b\runtime\win64;C:\Program Files\MATLAB\R2013b\bin;C:\Program Files\MATLAB\R2013b\polyspace\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;C:\Users\tamir\Anaconda3;C:\Users\tamir\Anaconda3\Scripts;C:\Users\tamir\Anaconda3\Library\bin;C:\Users\tamir\AppData\Local\Microsoft\WindowsApps;C:\Users\tamir\AppData\Local\Programs\MiKTeX 2.9\miktex\bin\x64\;C:\Users\tamir\AppData\Local\GitHubDesktop\bin;C:\Users\tamir\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;C:\Users\tamir\.dotnet\tools
+USERNAME=tamir
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 78 Stepping 3, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 8 , 64 bit Build 9200 
+
+CPU:total 4 (2 cores per cpu, 2 threads per core) family 6 model 78 stepping 3, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, ht, tsc, tscinvbit
+
+Memory: 4k page, physical 8233624k(692608k free), swap 17577908k(3953040k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (23.6-b04) for windows-amd64 JRE (1.7.0_11-b21), built on Jan 12 2013 02:38:42 by "java_re" with unknown MS VC++:1600
+
+time: Wed Jan 27 11:00:38 2021
+elapsed time: 257487 seconds
+

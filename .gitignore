@@ -22,4 +22,7 @@ poyntingComsol/
 *.mat
 *.asv
 *.pyc
+*.zip
+*.jpeg
+*.fig
 __MACOSX/
